@@ -1,3 +1,10 @@
-Welcome to the Splunk wiki!
+Welcome to my Splunk wiki!
 
-Splunk Terminology
+# Splunk Terminology : 
+##  Splunk Cloud
+> **Splunk SPL** (Search Processing Language) 
+
+> **Pivot** ( Use it to create Tables and Charts with SPL ) 
+
+> **Dashboards & Visualizations** ( to create Dashboards ) 
+
